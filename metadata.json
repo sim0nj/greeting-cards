@@ -1,0 +1,5 @@
+{
+  "name": "Greeting Cards",
+  "description": "A custom greeting card generator powered by AI. Create unique cards for any occasion with AI-generated artwork and heartwarming messages.",
+  "requestFramePermissions": []
+}
